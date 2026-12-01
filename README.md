@@ -9,4 +9,4 @@ e maximizar a produtividade.
 Primeiramente é necessário baixar o xampp, caso não possua.
 Ao fazer o download dos arquivos de códigos, coloque os arquivos na aba xampp onde está localizado em disco local e deixa em 'htdocs'
 Após, abra o xampp e ativa o apache e MYSQL, para disponibilizar o site em browser
-Com isso, basta acessar em qualquer browser e digite http://localhost/nexaflow-kanban e assim, terá o acesso do site!
+Com isso, basta acessar em qualquer browser e digite localhost/nexaflow-kanban e assim, terá o acesso do site!
